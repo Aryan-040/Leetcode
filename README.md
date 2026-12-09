@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Aryan-040/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/Aryan-040/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Aryan-040/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/Aryan-040/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Aryan-040/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2540-minimum-common-value](https://github.com/Aryan-040/Leetcode/tree/master/2540-minimum-common-value) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Aryan-040/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Aryan-040/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Aryan-040/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aryan-040/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Aryan-040/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Aryan-040/Leetcode/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Aryan-040/Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2484-count-palindromic-subsequences](https://github.com/Aryan-040/Leetcode/tree/master/2484-count-palindromic-subsequences) |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Aryan-040/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Aryan-040/Leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Aryan-040/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Aryan-040/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2540-minimum-common-value](https://github.com/Aryan-040/Leetcode/tree/master/2540-minimum-common-value) |
 | [2747-count-zero-request-servers](https://github.com/Aryan-040/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Aryan-040/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -412,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0686-repeated-string-match](https://github.com/Aryan-040/Leetcode/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/Aryan-040/Leetcode/tree/master/0796-rotate-string) |
 | [1392-longest-happy-prefix](https://github.com/Aryan-040/Leetcode/tree/master/1392-longest-happy-prefix) |
+| [2301-match-substring-after-replacement](https://github.com/Aryan-040/Leetcode/tree/master/2301-match-substring-after-replacement) |
 ## Two Pointers
 |  |
 | ------- |
